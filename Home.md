@@ -1,1 +1,1 @@
-Welcome to the L0cation_Undefined-maps wiki!
+Все разделы в панели справа
